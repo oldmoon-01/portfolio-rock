@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Songyue Zhao — Brand designer working at the intersection of technology, strategy, and visual communication. Selected works in AI, B2B, and tech brand design." />
+  <title>Songyue Zhao — Brand Designer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/animations.css" />
+  <link rel="stylesheet" href="styles/responsive.css" />
+</head>
+<body>
+  <!-- ============== LOADER ============== -->
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <div class="loader__bar"><span></span></div>
+      <div class="loader__meta">
+        <span class="loader__count" id="loaderCount">00</span>
+        <span class="loader__label">LOADING PORTFOLIO</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============== CUSTOM CURSOR ============== -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__text" id="cursorText"></span>
+  </div>
+
+  <!-- ============== NAV ============== -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo" data-cursor="link">
+      <span class="nav__logo-mark">●</span>
+      <span class="nav__logo-text">Songyue Zhao</span>
+    </a>
+    <nav class="nav__menu">
+      <a href="#works" class="nav__link" data-cursor="link">Works</a>
+      <a href="#about" class="nav__link" data-cursor="link">About</a>
+      <a href="#contact" class="nav__link" data-cursor="link">Contact</a>
+    </nav>
+    <a href="#contact" class="nav__cta" data-cursor="cta">
+      <span>Get in touch</span>
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 13L13 1M13 1H3M13 1V11" stroke="currentColor" stroke-width="1.5"/></svg>
+    </a>
+  </header>
+
+  <!-- ============== HERO ============== -->
+  <section class="hero hero--stone" id="top">
+
+
+    <div class="hero__stone-wrap">
+      <figure class="hero__stone" data-parallax="0.04">
+        <img src="assets/images/hero-stone.png" alt="Portfolio carved in stone" class="hero__stone-img" />
+      </figure>
+    </div>
+
+    <div class="hero__footer">
+      <p class="hero__sub">
+        Songyue Zhao — Brand designer working at the intersection of technology, strategy, and visual communication. Focusing on AI and B2B, working globally.
+      </p>
+      <div class="hero__scroll">
+        <span>Scroll to enter</span>
+        <div class="hero__scroll-line"><span></span></div>
+      </div>
+    </div>
+
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__bg-glow"></div>
+      <div class="hero__bg-grain"></div>
+    </div>
+  </section>
+
+  <!-- ============== MARQUEE ============== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Brand Identity</span><span class="marquee__dot">✦</span>
+      <span>Exhibition Design</span><span class="marquee__dot">✦</span>
+      <span>Visual Systems</span><span class="marquee__dot">✦</span>
+      <span>Campaign</span><span class="marquee__dot">✦</span>
+      <span>Editorial</span><span class="marquee__dot">✦</span>
+      <span>Packaging</span><span class="marquee__dot">✦</span>
+      <span>Brand Identity</span><span class="marquee__dot">✦</span>
+      <span>Exhibition Design</span><span class="marquee__dot">✦</span>
+      <span>Visual Systems</span><span class="marquee__dot">✦</span>
+      <span>Campaign</span><span class="marquee__dot">✦</span>
+      <span>Editorial</span><span class="marquee__dot">✦</span>
+      <span>Packaging</span><span class="marquee__dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ============== MANIFESTO ============== -->
+  <section class="manifesto" id="manifesto">
+    <span class="section-label">— 01 / MANIFESTO</span>
+    <h2 class="manifesto__text">
+      <span class="reveal-word">I</span>
+      <span class="reveal-word">see</span>
+      <span class="reveal-word">design</span>
+      <span class="reveal-word">as</span>
+      <span class="reveal-word">a</span>
+      <span class="reveal-word">bridge</span>
+      <span class="reveal-word">between</span>
+      <span class="reveal-word">strategic</span>
+      <span class="reveal-word">thinking</span>
+      <br />
+      <span class="reveal-word">and</span>
+      <span class="reveal-word accent">human</span>
+      <span class="reveal-word accent">emotion,</span>
+      <br />
+      <span class="reveal-word">creating</span>
+      <span class="reveal-word">visual</span>
+      <span class="reveal-word">languages</span>
+      <span class="reveal-word">that</span>
+      <span class="reveal-word">give</span>
+      <span class="reveal-word">brands</span>
+      <span class="reveal-word">a</span>
+      <span class="reveal-word accent">meaningful</span>
+      <span class="reveal-word accent">voice.</span>
+    </h2>
+  </section>
+
+  <!-- ============== SELECTED WORKS (INDEX) ============== -->
+  <section class="works" id="works">
+    <div class="works__head">
+      <span class="section-label">— 02 / SELECTED WORKS</span>
+      <h2 class="works__title">Different contexts.<br/><em>Consistent thinking.</em></h2>
+    </div>
+
+    <ul class="works__list" id="worksList">
+      <li class="works__item" data-project="01" data-cursor="view">
+        <a href="#project-01" class="works__link">
+          <span class="works__num">01</span>
+          <span class="works__name">Stay Wise, Stay True</span>
+          <span class="works__client">Campaign</span>
+          <span class="works__cat">Brand Identity · Campaign</span>
+          <span class="works__arrow">→</span>
+          <div class="works__preview"><img src="assets/images/p1-1.jpg" alt="" loading="lazy" /></div>
+        </a>
+      </li>
+      <li class="works__item" data-project="02" data-cursor="view">
+        <a href="#project-02" class="works__link">
+          <span class="works__num">02</span>
+          <span class="works__name">SUNNYUP</span>
+          <span class="works__client">Educational Pack</span>
+          <span class="works__cat">Product · Packaging</span>
+          <span class="works__arrow">→</span>
+          <div class="works__preview"><img src="assets/images/p2-1.jpg" alt="" loading="lazy" /></div>
+        </a>
+      </li>
+      <li class="works__item" data-project="03" data-cursor="view">
+        <a href="#project-03" class="works__link">
+          <span class="works__num">03</span>
+          <span class="works__name">Consolation Reticule</span>
+          <span class="works__client">Critical Design</span>
+          <span class="works__cat">Social · Editorial</span>
+          <span class="works__arrow">→</span>
+          <div class="works__preview"><img src="assets/images/p3-1.jpg" alt="" loading="lazy" /></div>
+        </a>
+      </li>
+      <li class="works__item" data-project="04" data-cursor="view">
+        <a href="#project-04" class="works__link">
+          <span class="works__num">04</span>
+          <span class="works__name">Real Symptom, Fake Prescription</span>
+          <span class="works__client">Art Project</span>
+          <span class="works__cat">Exhibition · Editorial</span>
+          <span class="works__arrow">→</span>
+          <div class="works__preview"><img src="assets/images/p4-1.jpg" alt="" loading="lazy" /></div>
+        </a>
+      </li>
+      <li class="works__item" data-project="05" data-cursor="view">
+        <a href="#project-05" class="works__link">
+          <span class="works__num">05</span>
+          <span class="works__name">Autumn Rush</span>
+          <span class="works__client">Universal Music Group</span>
+          <span class="works__cat">Festival · Brand Identity</span>
+          <span class="works__arrow">→</span>
+          <div class="works__preview"><img src="assets/images/p5-1.jpg" alt="" loading="lazy" /></div>
+        </a>
+      </li>
+      <li class="works__item" data-project="06" data-cursor="view">
+        <a href="#project-06" class="works__link">
+          <span class="works__num">06</span>
+          <span class="works__name">SEAFRONT</span>
+          <span class="works__client">Camping Brand</span>
+          <span class="works__cat">Brand · Touchpoints</span>
+          <span class="works__arrow">→</span>
+          <div class="works__preview"><img src="assets/images/p6-1.jpg" alt="" loading="lazy" /></div>
+        </a>
+      </li>
+      <li class="works__item" data-project="07" data-cursor="view">
+        <a href="#project-07" class="works__link">
+          <span class="works__num">07</span>
+          <span class="works__name">Abaka AI</span>
+          <span class="works__client">Abaka AI</span>
+          <span class="works__cat">Brand Identity · Campaign</span>
+          <span class="works__arrow">→</span>
+          <div class="works__preview"><img src="assets/images/p7-1.jpg" alt="" loading="lazy" /></div>
+        </a>
+      </li>
+      <li class="works__item" data-project="08" data-cursor="view">
+        <a href="#project-08" class="works__link">
+          <span class="works__num">08</span>
+          <span class="works__name">2077 AI · 2077 Ventures</span>
+          <span class="works__client">AI Ecosystem</span>
+          <span class="works__cat">Brand · Campaign</span>
+          <span class="works__arrow">→</span>
+          <div class="works__preview"><img src="assets/images/p8-1.jpg" alt="" loading="lazy" /></div>
+        </a>
+      </li>
+      <li class="works__item" data-project="09" data-cursor="view">
+        <a href="#project-09" class="works__link">
+          <span class="works__num">09</span>
+          <span class="works__name">REX Dollars</span>
+          <span class="works__client">REX Platform</span>
+          <span class="works__cat">Promotional · Print</span>
+          <span class="works__arrow">→</span>
+          <div class="works__preview"><img src="assets/images/p9-1.jpg" alt="" loading="lazy" /></div>
+        </a>
+      </li>
+      <li class="works__item" data-project="10" data-cursor="view">
+        <a href="#project-10" class="works__link">
+          <span class="works__num">10</span>
+          <span class="works__name">整数智能 · Molar Intelligence</span>
+          <span class="works__client">Molar Intelligence</span>
+          <span class="works__cat">Brand Identity · Exhibition</span>
+          <span class="works__arrow">→</span>
+          <div class="works__preview"><img src="assets/images/p10-1.jpg" alt="" loading="lazy" /></div>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ============== PROJECT 01 — STAY WISE, STAY TRUE ============== -->
+  <article class="project project--gallery" id="project-01">
+    <div class="project__top">
+      <div class="project__meta">
+        <span class="project__num">/ 01</span>
+        <span class="project__cat">CAMPAIGN · BRAND IDENTITY</span>
+      </div>
+      <h3 class="project__title">
+        <span class="reveal-line"><span class="reveal-line__inner">Stay Wise, Stay <em>True</em>.</span></span>
+      </h3>
+      <p class="project__lead">
+        A campaign that helps young people identify fake news on social media — through Instagram, a website, and a print booklet, built around a handcrafted pixel typography system.
+      </p>
+    </div>
+
+    <figure class="project__image">
+      <img src="assets/images/p1-1.jpg" alt="Stay Wise Stay True — brand overview" loading="lazy" />
+      <figcaption>Fig. 01 — Brand system overview.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p1-2.jpg" alt="Stay Wise Stay True — research process" loading="lazy" />
+      <figcaption>Fig. 02 — Research process: mind map + data visualization of news coverage during elections.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p1-3.jpg" alt="Stay Wise Stay True — Instagram storyboard + typography" loading="lazy" />
+      <figcaption>Fig. 03 — Instagram storyboard + pixel typography sketches.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p1-4.jpg" alt="Stay Wise Stay True — website design" loading="lazy" />
+      <figcaption>Fig. 04 — Website design across desktop screens.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p1-5.jpg" alt="Stay Wise Stay True — print + social" loading="lazy" />
+      <figcaption>Fig. 05 — Print booklet, posters, and Instagram application.</figcaption>
+    </figure>
+  
+    <a href="#works" class="project__back" data-cursor="link">
+      <span class="project__back-text">← Back to Works Index</span>
+      <span class="project__back-meta">01 / 10</span>
+    </a>
+  </article>
+
+  <!-- ============== PROJECT 02 — SUNNYUP ============== -->
+  <article class="project project--gallery" id="project-02">
+    <div class="project__top">
+      <div class="project__meta">
+        <span class="project__num">/ 02</span>
+        <span class="project__cat">EDUCATIONAL DESIGN · PACKAGING</span>
+      </div>
+      <h3 class="project__title">
+        <span class="reveal-line"><span class="reveal-line__inner">SUNNYUP</span></span>
+      </h3>
+      <p class="project__lead">
+        An educational pack that helps children improve creativity and sensory abilities during play — using tactile craft projects to stimulate the senses, with materials and booklets inspired by nature.
+      </p>
+    </div>
+
+    <figure class="project__image">
+      <img src="assets/images/p2-1.jpg" alt="SUNNYUP — brand intro and packaging" loading="lazy" />
+      <figcaption>Fig. 01 — Brand introduction + packaging.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p2-2.jpg" alt="SUNNYUP — experiment work" loading="lazy" />
+      <figcaption>Fig. 02 — Experiment: mind map, material studies, layout drafts.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p2-3.jpg" alt="SUNNYUP — booklet design" loading="lazy" />
+      <figcaption>Fig. 03 — Booklet, instruction sheets, and activity sheets.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p2-4.jpg" alt="SUNNYUP — final product" loading="lazy" />
+      <figcaption>Fig. 04 — Final product photography + play scenarios.</figcaption>
+    </figure>
+  
+    <a href="#works" class="project__back" data-cursor="link">
+      <span class="project__back-text">← Back to Works Index</span>
+      <span class="project__back-meta">02 / 10</span>
+    </a>
+  </article>
+
+  <!-- ============== PROJECT 03 — CONSOLATION RETICULE ============== -->
+  <article class="project project--gallery" id="project-03">
+    <div class="project__top">
+      <div class="project__meta">
+        <span class="project__num">/ 03</span>
+        <span class="project__cat">SOCIAL DESIGN · EDITORIAL</span>
+      </div>
+      <h3 class="project__title">
+        <span class="reveal-line"><span class="reveal-line__inner">Consolation <em>Reticule</em></span></span>
+      </h3>
+      <p class="project__lead">
+        A personal archive project born from the COVID-19 lockdown. By collecting observations, emotions, and imaginative fragments from daily life — then translating them into words, symbols, and graphic language on a reticule — the work became a portable container of personal stories, shared with neighbors as small gestures of comfort, connection, and collective memory.
+      </p>
+    </div>
+
+    <figure class="project__image">
+      <img src="assets/images/p3-1.jpg" alt="Consolation Reticule — project intro" loading="lazy" />
+      <figcaption>Fig. 01 — Project introduction: a personal archive of pandemic lockdown.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p3-2.jpg" alt="Consolation Reticule — process" loading="lazy" />
+      <figcaption>Fig. 02 — Process: research, mind map, food associations, daily life study.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p3-3.jpg" alt="Consolation Reticule — book design" loading="lazy" />
+      <figcaption>Fig. 03 — Book design: face illustrations and the "ritual" object.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p3-4.jpg" alt="Consolation Reticule — booklet pages" loading="lazy" />
+      <figcaption>Fig. 04 — Booklet pages: emotional storytelling through illustration.</figcaption>
+    </figure>
+  
+    <a href="#works" class="project__back" data-cursor="link">
+      <span class="project__back-text">← Back to Works Index</span>
+      <span class="project__back-meta">03 / 10</span>
+    </a>
+  </article>
+
+  <!-- ============== PROJECT 04 — REAL SYMPTOM, FAKE PRESCRIPTION ============== -->
+  <article class="project project--gallery" id="project-04">
+    <div class="project__top">
+      <div class="project__meta">
+        <span class="project__num">/ 04</span>
+        <span class="project__cat">ART · EXHIBITION · EDITORIAL</span>
+      </div>
+      <h3 class="project__title">
+        <span class="reveal-line"><span class="reveal-line__inner">Real Symptom, <em>Fake Prescription</em></span></span>
+      </h3>
+      <p class="project__lead">
+        A healing space for adults and children — write your symptoms on pillboxes, receive a "prescription" of activities. An art project blurring psychology, packaging design, and exhibition.
+      </p>
+    </div>
+
+    <figure class="project__image">
+      <img src="assets/images/p4-1.jpg" alt="Real Symptom Fake Prescription — project intro" loading="lazy" />
+      <figcaption>Fig. 01 — Project introduction: the healing installation in gallery space.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p4-2.jpg" alt="Real Symptom Fake Prescription — experiment" loading="lazy" />
+      <figcaption>Fig. 02 — Experiment: medicine box patterns, label design, and page studies.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p4-3.jpg" alt="Real Symptom Fake Prescription — booklet & package" loading="lazy" />
+      <figcaption>Fig. 03 — Booklet + package design: pillbox unboxing and printed pages.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p4-4.jpg" alt="Real Symptom Fake Prescription — exhibition" loading="lazy" />
+      <figcaption>Fig. 04 — Exhibition views: gallery installation.</figcaption>
+    </figure>
+  
+    <a href="#works" class="project__back" data-cursor="link">
+      <span class="project__back-text">← Back to Works Index</span>
+      <span class="project__back-meta">04 / 10</span>
+    </a>
+  </article>
+
+  <!-- ============== PROJECT 05 — AUTUMN RUSH ============== -->
+  <article class="project project--gallery" id="project-05">
+    <div class="project__top">
+      <div class="project__meta">
+        <span class="project__num">/ 05</span>
+        <span class="project__cat">MUSIC FESTIVAL · BRAND IDENTITY</span>
+      </div>
+      <h3 class="project__title">
+        <span class="reveal-line"><span class="reveal-line__inner">Autumn Rush — <em>D&AD Brief</em></span></span>
+      </h3>
+      <p class="project__lead">
+        A D&AD student brief reimagining an escape from routine into a vibrant musical festival — visual identity, posters, email, wristbands, and merchandise, made for Universal Music Group.
+      </p>
+    </div>
+
+    <figure class="project__image">
+      <img src="assets/images/p5-1.jpg" alt="Autumn Rush — festival intro & stage" loading="lazy" />
+      <figcaption>Fig. 01 — Festival introduction + stage concept.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p5-2.jpg" alt="Autumn Rush — poster design" loading="lazy" />
+      <figcaption>Fig. 02 — Poster design series.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p5-3.jpg" alt="Autumn Rush — invitation email" loading="lazy" />
+      <figcaption>Fig. 03 — Invitation email: interactive digital piece.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p5-4.jpg" alt="Autumn Rush — wristband" loading="lazy" />
+      <figcaption>Fig. 04 — Wristband design.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p5-5.jpg" alt="Autumn Rush — merchandise" loading="lazy" />
+      <figcaption>Fig. 05 — Merchandise: tickets, t-shirt, tote bag.</figcaption>
+    </figure>
+  
+    <a href="#works" class="project__back" data-cursor="link">
+      <span class="project__back-text">← Back to Works Index</span>
+      <span class="project__back-meta">05 / 10</span>
+    </a>
+  </article>
+
+
+  <!-- ============== PROJECT 06 — SEAFRONT ============== -->
+  <article class="project project--gallery" id="project-06">
+    <div class="project__top">
+      <div class="project__meta">
+        <span class="project__num">/ 06</span>
+        <span class="project__cat">CAMPING BRAND · TOUCHPOINTS</span>
+      </div>
+      <h3 class="project__title">
+        <span class="reveal-line"><span class="reveal-line__inner">SEAFRONT</span></span>
+      </h3>
+      <p class="project__lead">
+        A complete brand system for a seaside camping experience — visual identity, workshop brochures, signature touchpoints (keychains, badges, signage), and a full gift box designed to feel like a natural extension of the outdoor ritual.
+      </p>
+    </div>
+
+    <figure class="project__image">
+      <img src="assets/images/p6-1.jpg" alt="SEAFRONT — brand intro + mobile/social" loading="lazy" />
+      <figcaption>Fig. 01 — Brand introduction: mobile experience + social media.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p6-2.jpg" alt="SEAFRONT — workshop brochures" loading="lazy" />
+      <figcaption>Fig. 02 — Workshop brochures (活动手册设计).</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p6-3.jpg" alt="SEAFRONT — touchpoints" loading="lazy" />
+      <figcaption>Fig. 03 — Touchpoints: keychains, badges, signage, wayfinding.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p6-4.jpg" alt="SEAFRONT — gift box" loading="lazy" />
+      <figcaption>Fig. 04 — Camping gift box + outdoor activation.</figcaption>
+    </figure>
+  
+    <a href="#works" class="project__back" data-cursor="link">
+      <span class="project__back-text">← Back to Works Index</span>
+      <span class="project__back-meta">06 / 10</span>
+    </a>
+  </article>
+
+  <!-- ============== PROJECT 07 — ABAKA AI ============== -->
+  <article class="project project--gallery" id="project-07">
+    <div class="project__top">
+      <div class="project__meta">
+        <span class="project__num">/ 07</span>
+        <span class="project__cat">AI BRAND · COMMERCIAL WORKS</span>
+      </div>
+      <h3 class="project__title">
+        <span class="reveal-line"><span class="reveal-line__inner">Abaka AI</span></span>
+      </h3>
+      <p class="project__lead">
+        Led the multi-dimensional visual design and marketing material work for Abaka AI. The work spans digital campaigns, offline events, brand communications, and exhibition materials, all carrying a consistent brand voice and signature orange palette.
+      </p>
+    </div>
+
+    <figure class="project__image">
+      <img src="assets/images/p7-1.jpg" alt="Abaka AI — commercial works collection" loading="lazy" />
+      <figcaption>Fig. 01 — Brand system, roll-up banners, flyers, social media.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p7-2.jpg" alt="Abaka AI — merchandise" loading="lazy" />
+      <figcaption>Fig. 02 — Merchandise: t-shirts, business cards, sticker kit.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p7-3.jpg" alt="Abaka AI — event presence" loading="lazy" />
+      <figcaption>Fig. 03 — Event presence: badges, gift wrapping, mobile activation.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p7-4.jpg" alt="Abaka AI — CVPR 2026 booth" loading="lazy" />
+      <figcaption>Fig. 04 — Exhibition booth for CVPR 2026 (Denver).</figcaption>
+    </figure>
+  
+    <a href="#works" class="project__back" data-cursor="link">
+      <span class="project__back-text">← Back to Works Index</span>
+      <span class="project__back-meta">07 / 10</span>
+    </a>
+  </article>
+
+  <!-- ============== PROJECT 08 — 2077 AI ============== -->
+  <article class="project project--gallery" id="project-08">
+    <div class="project__top">
+      <div class="project__meta">
+        <span class="project__num">/ 08</span>
+        <span class="project__cat">AI BRAND · COMMERCIAL WORKS</span>
+      </div>
+      <h3 class="project__title">
+        <span class="reveal-line"><span class="reveal-line__inner">2077 AI <em>· 2077 Ventures</em></span></span>
+      </h3>
+      <p class="project__lead">
+        A speculative brand identity for an AI ecosystem — roll-up banners, flyers, social media achievements, and a launch event invitation. The visual system uses "Electric Blue" as the anchor and 3D pixel/isometric graphics to render the abstract "AI data ecosystem" as a dynamic stack of cubes.
+      </p>
+    </div>
+
+    <figure class="project__image">
+      <img src="assets/images/p8-1.jpg" alt="2077 AI — brand identity" loading="lazy" />
+      <figcaption>Fig. 01 — Roll-up banner, flyers, and social media achievements.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p8-2.jpg" alt="2077 AI — launch event invitation" loading="lazy" />
+      <figcaption>Fig. 02 — Launch event invitation: envelope + 2077 Ventures mobile piece.</figcaption>
+    </figure>
+  
+    <a href="#works" class="project__back" data-cursor="link">
+      <span class="project__back-text">← Back to Works Index</span>
+      <span class="project__back-meta">08 / 10</span>
+    </a>
+  </article>
+
+  <!-- ============== PROJECT 09 — REX DOLLARS ============== -->
+  <article class="project project--gallery" id="project-09">
+    <div class="project__top">
+      <div class="project__meta">
+        <span class="project__num">/ 09</span>
+        <span class="project__cat">AI BRAND · COMMERCIAL WORKS</span>
+      </div>
+      <h3 class="project__title">
+        <span class="reveal-line"><span class="reveal-line__inner">REX <em>Dollars</em></span></span>
+      </h3>
+      <p class="project__lead">
+        A currency-inspired promotional collateral for the REX platform — translating the brand's core message of value, reward, and opportunity into a highly recognizable visual format. Used on-site at CES 2026 to strengthen booth presence and visitor engagement.
+      </p>
+    </div>
+
+    <figure class="project__image">
+      <img src="assets/images/p9-1.jpg" alt="REX Dollars — promotional collateral" loading="lazy" />
+      <figcaption>Fig. 01 — REX Banknotes: "Your Intelligence Is Worth Real".</figcaption>
+    </figure>
+  
+    <a href="#works" class="project__back" data-cursor="link">
+      <span class="project__back-text">← Back to Works Index</span>
+      <span class="project__back-meta">09 / 10</span>
+    </a>
+  </article>
+
+  <!-- ============== PROJECT 10 — MOLAR INTELLIGENCE ============== -->
+  <article class="project project--gallery" id="project-10">
+    <div class="project__top">
+      <div class="project__meta">
+        <span class="project__num">/ 10</span>
+        <span class="project__cat">AI BRAND · COMMERCIAL WORKS</span>
+      </div>
+      <h3 class="project__title">
+        <span class="reveal-line"><span class="reveal-line__inner">整数智能 <em>· Molar Intelligence</em></span></span>
+      </h3>
+      <p class="project__lead">
+        Primary backdrop visual for Molar Intelligence at the 4th Global Digital Trade Expo (GDTE). The design uses a dark-tech aesthetic with aurora-inspired lighting and a bold typographic hierarchy — combining social media, a stage backdrop, and an iPad invitation to communicate the company's end-to-end data service ecosystem.
+      </p>
+    </div>
+
+    <figure class="project__image">
+      <img src="assets/images/p10-1.jpg" alt="Molar Intelligence — business event materials" loading="lazy" />
+      <figcaption>Fig. 01 — Business event materials + iPad invitation.</figcaption>
+    </figure>
+
+    <figure class="project__image">
+      <img src="assets/images/p10-2.jpg" alt="Molar Intelligence — stage backdrop" loading="lazy" />
+      <figcaption>Fig. 02 — Stage backdrop: "智能驾驶行业的数据合伙人".</figcaption>
+    </figure>
+  
+    <a href="#works" class="project__back" data-cursor="link">
+      <span class="project__back-text">← Back to Works Index</span>
+      <span class="project__back-meta">10 / 10</span>
+    </a>
+  </article>
+
+  <!-- ============== ABOUT ============== -->
+  <section class="studio" id="about">
+    <span class="section-label">— 04 / ABOUT</span>
+
+    <div class="studio__grid">
+      <figure class="studio__portrait" data-parallax="0.08">
+        <img src="assets/images/portrait.jpg" alt="Portrait of Songyue Zhao" />
+              </figure>
+
+      <div class="studio__text">
+        <h2 class="studio__title">
+          <span class="reveal-line"><span class="reveal-line__inner">Songyue Zhao</span></span>
+          <span class="reveal-line"><span class="reveal-line__inner"><em>— brand designer</em></span></span>
+          <span class="reveal-line"><span class="reveal-line__inner"><em>for AI · B2B.</em></span></span>
+        </h2>
+
+        <p class="studio__copy">
+          I am a brand designer exploring the intersection of technology, strategy, and visual communication. With a focus on AI and B2B industries, I translate complex ideas into clear, structured, and impactful brand narratives.
+        </p>
+        <p class="studio__copy">
+          Through systematic thinking and cross-cultural perspectives, I create visual identities and experiences that help technology brands communicate with clarity and confidence across global markets.
+        </p>
+      </div>
+
+      <div class="studio__services">
+        <h4 class="studio__sub">— What I do</h4>
+        <ul>
+          <li>Brand Strategy & Positioning</li>
+          <li>Visual Identity Systems</li>
+          <li>AI & Tech Brand Design</li>
+          <li>B2B Communication Design</li>
+          <li>Design Systems & Tooling</li>
+          <li>Cross-cultural Adaptation</li>
+        </ul>
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- ============== CONTACT ============== -->
+  <section class="contact" id="contact">
+    <div class="contact__head">
+      <span class="section-label">— 05 / CONTACT</span>
+      <h2 class="contact__title">
+        <span class="reveal-line"><span class="reveal-line__inner">Let's build something</span></span>
+        <span class="reveal-line"><span class="reveal-line__inner"><em>memorable.</em></span></span>
+      </h2>
+    </div>
+
+    <div class="contact__grid">
+      <a href="mailto:oldmoonsp@163.com" class="contact__email" data-cursor="cta">
+        <span class="contact__email-label">Get in touch</span>
+        <span class="contact__email-value">oldmoonsp@163.com</span>
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M5 35L35 5M35 5H13M35 5V27" stroke="currentColor" stroke-width="1.5"/></svg>
+      </a>
+
+      <div class="contact__col">
+        <h4>— Based in</h4>
+        <p>Based in Hangzhou<br/>Remote & On-site<br/>Available</p>
+      </div>
+      <div class="contact__col">
+        <h4>— Social</h4>
+        <ul>
+          <li><a href="https://www.instagram.com/yues_zz?igsh=MTd5eTRnZnllZ21pOQ%3D%3D&utm_source=qr" target="_blank" rel="noopener" data-cursor="link">Instagram ↗</a></li>
+          <li><a href="https://www.linkedin.com/in/songyue-z-a3673a372" target="_blank" rel="noopener" data-cursor="link">LinkedIn ↗</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="footer">
+    <div class="footer__top">
+      <span class="footer__brand">Songyue Zhao © 2026</span>
+
+      <a href="#top" class="footer__top" data-cursor="link">Back to top ↑</a>
+    </div>
+    <div class="footer__big">PORTFOLIO</div>
+  </footer>
+
+  <!-- ============== SCRIPTS ============== -->
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="scripts/scroll.js"></script>
+  <script src="scripts/reveal.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>
