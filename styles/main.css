@@ -1616,14 +1616,14 @@ em {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
-  padding: 2.5rem;
+  padding: 2rem;
   background: var(--c-text);
   color: var(--c-bg);
   border-radius: var(--r-lg);
   position: relative;
   overflow: hidden;
   transition: transform .4s var(--ease-out);
-  min-height: 280px;
+  min-height: 220px;
   justify-content: space-between;
 }
 

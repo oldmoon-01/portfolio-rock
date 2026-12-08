@@ -246,7 +246,7 @@
   .contact__email--phone {
     grid-column: span 1;
     padding: 1.5rem;
-    min-height: 200px;
+    min-height: 165px;
   }
 
   .contact__email-value {
